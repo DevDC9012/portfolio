@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="A personal archive of software projects, backend development and technical work." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="~/portfolio — Software engineer" />
+    <meta property="og:description" content="A personal archive of software projects, backend development and technical work." />
+    <meta property="og:image" content="/hero-dithered.webp" />
+    <meta name="twitter:image" content="/hero-dithered.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>~/portfolio — Software engineer</title>
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('portfolio-theme')
+        if (savedTheme === 'day' || savedTheme === 'night') {
+          document.documentElement.dataset.theme = savedTheme
+        }
+      } catch {}
+    </script>
+    <script id="person-jsonld" type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"[todo]","jobTitle":"Software engineer, mostly backend."}</script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

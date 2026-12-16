@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+
+  /* Colours */
+  --color-text: #FFFFFF;
+  --color-surface: #000000;
+  --color-on-surface: var(--color-text);
+  --color-surface-elevated: #0A0A0A;
+  --color-on-surface-elevated: var(--color-text);
+  --color-primary: var(--color-text);
+  --color-on-primary: var(--color-text);
+  --color-secondary: var(--color-text);
+  --color-on-secondary: var(--color-text);
+  --color-muted: var(--color-text);
+  --color-outline: #292929;
+  --color-outline-subtle: #171717;
+  --color-pure-white: #FFFFFF;
+
+  /* Font families */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-body: "Commissioner", Arial, sans-serif;
+  --font-mono: "Spline Sans Mono", "Courier New", monospace;
+
+  /* Typography: display-lg */
+  --type-display-lg-family: var(--font-display);
+  --type-display-lg-size: 64px;
+  --type-display-lg-weight: 400;
+  --type-display-lg-line-height: 68px;
+  --type-display-lg-letter-spacing: -1.5px;
+
+  /* Typography: display-lg-mobile */
+  --type-display-lg-mobile-size: 32px;
+  --type-display-lg-mobile-weight: 400;
+  --type-display-lg-mobile-line-height: 36px;
+  --type-display-lg-mobile-letter-spacing: -0.75px;
+
+  /* Typography: headline-lg */
+  --type-headline-lg-family: var(--font-display);
+  --type-headline-lg-size: 40px;
+  --type-headline-lg-weight: 400;
+  --type-headline-lg-line-height: 44px;
+  --type-headline-lg-letter-spacing: -0.75px;
+
+  /* Typography: headline-lg-mobile */
+  --type-headline-lg-mobile-size: 28px;
+  --type-headline-lg-mobile-weight: 400;
+  --type-headline-lg-mobile-line-height: 32px;
+  --type-headline-lg-mobile-letter-spacing: -0.5px;
+
+  /* Typography: headline-md */
+  --type-headline-md-family: var(--font-body);
+  --type-headline-md-size: 24px;
+  --type-headline-md-weight: 500;
+  --type-headline-md-line-height: 30px;
+  --type-headline-md-letter-spacing: -0.25px;
+
+  /* Typography: title-md */
+  --type-title-md-family: var(--font-body);
+  --type-title-md-size: 18px;
+  --type-title-md-weight: 500;
+  --type-title-md-line-height: 24px;
+  --type-title-md-letter-spacing: -0.1px;
+
+  /* Typography: body-lg */
+  --type-body-lg-family: var(--font-body);
+  --type-body-lg-size: 16px;
+  --type-body-lg-weight: 400;
+  --type-body-lg-line-height: 26px;
+  --type-body-lg-letter-spacing: 0px;
+
+  /* Typography: body-md */
+  --type-body-md-family: var(--font-body);
+  --type-body-md-size: 14px;
+  --type-body-md-weight: 400;
+  --type-body-md-line-height: 22px;
+  --type-body-md-letter-spacing: 0px;
+
+  /* Typography: label-md */
+  --type-label-md-family: var(--font-mono);
+  --type-label-md-size: 12px;
+  --type-label-md-weight: 400;
+  --type-label-md-line-height: 16px;
+  --type-label-md-letter-spacing: 0.75px;
+
+  /* Typography: label-sm */
+  --type-label-sm-family: var(--font-mono);
+  --type-label-sm-size: 11px;
+  --type-label-sm-weight: 400;
+  --type-label-sm-line-height: 14px;
+  --type-label-sm-letter-spacing: 0.5px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 64px;
+  --section-spacing: 64px;
+  --page-margin-desktop: 48px;
+  --page-margin-mobile: 24px;
+
+  /* Layout */
+  --layout-max-width: 1280px;
+  --layout-columns: 12;
+  --layout-gutter: 16px;
+
+  /* Borders and shapes */
+  --border-width-hairline: 1px;
+  --border-hairline: 1px solid #292929;
+  --radius-none: 0px;
+  --radius-default: 0px;
+
+  /* Motion */
+  --motion-state-duration: 150ms;
+  --motion-state-delay: 0ms;
+  --motion-state-timing: cubic-bezier(0.2, 0, 0, 1);
+  --motion-enter-duration: 280ms;
+  --motion-enter-delay: 0ms;
+  --motion-enter-timing: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root[data-theme="day"] {
+  color-scheme: light;
+  --color-text: #000000;
+  --color-surface: #FFFFFF;
+  --color-on-surface: var(--color-text);
+  --color-surface-elevated: #F2F2F2;
+  --color-on-surface-elevated: var(--color-text);
+  --color-primary: var(--color-text);
+  --color-on-primary: var(--color-text);
+  --color-secondary: var(--color-text);
+  --color-on-secondary: var(--color-text);
+  --color-muted: var(--color-text);
+}
