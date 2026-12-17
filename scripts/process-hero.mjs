@@ -29,3 +29,4 @@ if (source) {
   await sharp(Buffer.from(svg)).webp({ quality: 85, effort: 5 }).toFile(output)
   console.log('Generated procedural dither placeholder -> public/hero-dithered.webp')
 }
+//this script handles missing missing assests file aswell
