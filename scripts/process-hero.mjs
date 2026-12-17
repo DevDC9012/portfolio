@@ -5,7 +5,9 @@ import sharp from 'sharp'
 const root = process.cwd()
 const sourceDir = path.join(root, 'src/assets')
 const output = path.join(root, 'public/hero-dithered.webp')
-const source = fs.readdirSync(sourceDir).find((name) => /^hero-source\.(png|jpe?g|webp|tiff?)$/i.test(name))
+const source = fs.existsSync(sourceDir)
+  ? fs.readdirSync(sourceDir).find((name) => /^hero-source\.(png|jpe?g|webp|tiff?)$/i.test(name))
+  : undefined
 
 if (source) {
   const base = await sharp(path.join(sourceDir, source)).resize({ width: 1400, height: 900, fit: 'cover' }).greyscale().normalise().modulate({ brightness: 1.08 }).tint('#8dff79').threshold(112).png().toBuffer()
